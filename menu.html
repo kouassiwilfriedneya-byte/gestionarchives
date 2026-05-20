@@ -1,0 +1,96 @@
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu Principal - Gestion des Archives</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #ffffff, #ffffff);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #000000;
+    }
+
+    .menu-container {
+      background: rgba(0, 0, 0, 0.1);
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+      padding: 40px;
+      text-align: center;
+      width: 350px;
+      backdrop-filter: blur(8px);
+    }
+
+    .menu-container h1 {
+      margin-bottom: 30px;
+      font-size: 26px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      border-bottom: 2px solid #000000;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .menu-button {
+      display: block;
+      width: 100%;
+      background: #03030333;
+      border: none;
+      border-radius: 10px;
+      color: #ffffff;
+      padding: 15px;
+      margin: 15px 0;
+      font-size: 18px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .menu-button:hover {
+      background: #ffffff;
+      color: #000000;
+      transform: scale(1.05);
+    }
+
+    .logout {
+      background: #000000;
+    }
+
+    .logout:hover {
+      background: #0b0a0a;
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="menu-container">
+    <h1>Menu Principal</h1>
+
+    <button class="menu-button" onclick="window.location.href='ajout.php'">
+      Ajouter des archives
+    </button>
+
+    <button class="menu-button" onclick="window.location.href='consult.php'">
+       Consulter les archives
+      
+    </button>
+
+   
+     </button>
+
+    <button class="menu-button logout" onclick="window.location.href='connexion.php'">
+      Déconnexion
+    </button>
+
+  </div>
+
+</body>
+</html>
+
